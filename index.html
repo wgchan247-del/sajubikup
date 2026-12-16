@@ -2094,12 +2094,12 @@
                     hasHiddenInseong,
                     status: 'none',
                     verdictTitle: hasHiddenInseong
-                        ? '살인상생 미성립 (인성 지장간 잠재 · 투출 필요)'
-                        : '살인상생 미성립 (원국 내 인성 부재)',
+                        ? '관인상생 미성립 (인성 지장간 잠재 · 투출 필요)'
+                        : '관인상생 미성립 (원국 내 인성 부재)',
                     verdictBadgeCss: 'border-gold/35 bg-paperLight text-mutedText',
                     summary: hasHiddenInseong
-                        ? `《사주첩경》 기준, 인성(${ELEMENT_META[inseongEl].kr}·${ELEMENT_META[inseongEl].hanja})이 천간이나 지지 본기에 드러나지 않고 지장간 속에만 잠재해 있어, 현재 원국만으로는 칠살을 온전히 설기하여 일간을 생하는 살인상생이 성립되지 않습니다.`
-                        : `《사주첩경》 기준, 칠살의 기운을 받아 일간으로 연결해 줄 인수(${ELEMENT_META[inseongEl].kr}·${ELEMENT_META[inseongEl].hanja})가 원국에 없으므로 살인상생 구조가 성립하지 않습니다.`,
+                        ? `《사주첩경》 기준, 인성(${ELEMENT_META[inseongEl].kr}·${ELEMENT_META[inseongEl].hanja})이 천간이나 지지 본기에 드러나지 않고 지장간 속에만 잠재해 있어, 현재 원국만으로는 칠살을 온전히 설기하여 일간을 생하는 관인상생이 성립되지 않습니다.`
+                        : `《사주첩경》 기준, 칠살의 기운을 받아 일간으로 연결해 줄 인수(${ELEMENT_META[inseongEl].kr}·${ELEMENT_META[inseongEl].hanja})가 원국에 없으므로 관인상생 구조가 성립하지 않습니다.`,
                     checks: []
                 };
             }
@@ -2164,7 +2164,7 @@
                     tonggwanDetail = `시지(時支)의 칠살을 인접한 ${hasHourGanInseong ? '시간(時干)' : '일지(日支)'} 인수가 곧바로 설기하여 일간으로 생조하는 통관이 성립되었습니다.`;
                 } else {
                     passTonggwan = false;
-                    tonggwanDetail = `《사주첩경》 제2요건 결여: 시지의 칠살과 일주 사이에 통관할 인수가 부재하여 살인상생의 흐름이 단절되어 있습니다.`;
+                    tonggwanDetail = `《사주첩경》 제2요건 결여: 시지의 칠살과 일주 사이에 통관할 인수가 부재하여 관인상생의 흐름이 단절되어 있습니다.`;
                 }
             }
 
@@ -2186,7 +2186,7 @@
 
             let pureDetail = '재성(財星)의 과도한 극제(탐재괴인)나 천간 합거로 인수가 손상되지 않아 생화 통로가 청순하게 유지됩니다.';
             if (hasTamjae) {
-                pureDetail = `원국에 재성(${ELEMENT_META[jaeseongEl].kr}·${ELEMENT_META[jaeseongEl].hanja})이 ${jaeCount}자로 강해 인수를 극하는 '탐재괴인(貪財壞印)'의 소지가 있어, 인수의 살인상생 작용력이 반감됩니다.`;
+                pureDetail = `원국에 재성(${ELEMENT_META[jaeseongEl].kr}·${ELEMENT_META[jaeseongEl].hanja})이 ${jaeCount}자로 강해 인수를 극하는 '탐재괴인(貪財壞印)'의 소지가 있어, 인수의 관인상생 작용력이 반감됩니다.`;
             } else if (isInseongGanCombined) {
                 pureDetail = `천간에 투출한 인수가 다른 천간과 합(合)으로 묶여 있어 칠살을 온전히 받아 일간을 생하는 작용력이 약화됩니다.`;
             }
@@ -2201,19 +2201,19 @@
             let status, verdictTitle, verdictBadgeCss, summary;
             if (passSubstance && passAdjacent && passTonggwan && passPure) {
                 status = 'established';
-                verdictTitle = '살인상생 진격 성립 (四柱捷徑 이대 요건 충족)';
+                verdictTitle = '관인상생 진격 성립 (四柱捷徑 이대 요건 충족)';
                 verdictBadgeCss = 'border-gold bg-gold/20 text-goldLight font-bold';
-                summary = `《사주첩경》이 제시한 살인상생의 이대 요건(① 살·인·일주의 밀접 연결, ② 원거리 살관의 중간 통관)과 인수의 청순함을 모두 충족했습니다. 칠살은 인수에 설기되어 흉포함을 잃고, 일주는 인수의 생조를 받아 권위·학식·지위를 겸비하는 진격(眞格)입니다.${isStrong ? ' (단, 일간이 이미 신강하므로 운에서는 재성·식상으로 기운을 유통할 때 더욱 빛납니다.)' : ' (일간이 인수의 생조를 반기는 구조이므로 살인상생의 길복이 극대화됩니다.)'}`;
+                summary = `《사주첩경》이 제시한 관인상생의 이대 요건(① 살·인·일주의 밀접 연결, ② 원거리 살관의 중간 통관)과 인수의 청순함을 모두 충족했습니다. 칠살은 인수에 설기되어 흉포함을 잃고, 일주는 인수의 생조를 받아 권위·학식·지위를 겸비하는 진격(眞格)입니다.${isStrong ? ' (단, 일간이 이미 신강하므로 운에서는 재성·식상으로 기운을 유통할 때 더욱 빛납니다.)' : ' (일간이 인수의 생조를 반기는 구조이므로 관인상생의 길복이 극대화됩니다.)'}`;
             } else if (passSubstance && passAdjacent && passTonggwan && !passPure) {
                 status = 'partial';
-                verdictTitle = '조건부 살인상생 (半成 · 재극인/합거 보완 필요)';
+                verdictTitle = '조건부 관인상생 (半成 · 재극인/합거 보완 필요)';
                 verdictBadgeCss = 'border-gold/50 bg-gold/10 text-gold font-semibold';
-                summary = `《사주첩경》의 위치·통관 이대 요건은 갖추었으나, 원국 내 ${hasTamjae ? '재성의 극제(탐재괴인)' : '천간 합거'}로 인수의 힘이 일부 제약을 받고 있습니다. 대운·세운에서 관성이나 비겁이 재성을 조율할 때 살인상생의 귀격이 온전히 발현됩니다.`;
+                summary = `《사주첩경》의 위치·통관 이대 요건은 갖추었으나, 원국 내 ${hasTamjae ? '재성의 극제(탐재괴인)' : '천간 합거'}로 인수의 힘이 일부 제약을 받고 있습니다. 대운·세운에서 관성이나 비겁이 재성을 조율할 때 관인상생의 귀격이 온전히 발현됩니다.`;
             } else {
                 status = 'unestablished';
-                verdictTitle = '살인상생 불성립 (四柱捷徑 통관·연결 요건 결여)';
+                verdictTitle = '관인상생 불성립 (四柱捷徑 통관·연결 요건 결여)';
                 verdictBadgeCss = 'border-vermilion/60 bg-vermilion/20 text-[#f3a69e] font-bold';
-                summary = `원국에 칠살과 인성이 함께 존재하더라도 《사주첩경》의 핵심 원칙인 '${!passAdjacent ? '살·인·일주의 밀접 연결' : '원거리 살관의 중간 통관'}' 요건이 결여되어, 인수가 칠살의 기운을 받아 일간으로 연결하는 살인상생이 성립되지 않습니다. 따라서 인성 하나에만 의지하기보다 식상(食傷)의 제살력이나 대운에서의 통관 운을 활용해야 합니다.`;
+                summary = `원국에 칠살과 인성이 함께 존재하더라도 《사주첩경》의 핵심 원칙인 '${!passAdjacent ? '살·인·일주의 밀접 연결' : '원거리 살관의 중간 통관'}' 요건이 결여되어, 인수가 칠살의 기운을 받아 일간으로 연결하는 관인상생이 성립되지 않습니다. 따라서 인성 하나에만 의지하기보다 식상(食傷)의 제살력이나 대운에서의 통관 운을 활용해야 합니다.`;
             }
 
             return {
@@ -2451,7 +2451,7 @@
                     motto: '난세를 돌파하는 카리스마와 결단력을 품은 장수의 그릇',
                     sangsinName: '식신(食神) 또는 인성(印星)',
                     sangsinElList: [siksangEl, inseongEl],
-                    sangsinReason: '식신(食神)으로 칠살의 날카로움을 제압(식신제살)하거나, 인성(印星)으로 살의 압박을 권위로 화(살인상생)할 때 천하를 호령하는 대격으로 승화합니다.',
+                    sangsinReason: '식신(食神)으로 칠살의 날카로움을 제압(식신제살)하거나, 인성(印星)으로 살의 압박을 권위로 화(관인상생)할 때 천하를 호령하는 대격으로 승화합니다.',
                     essence: '\'편관격(偏官格)\'은 흔히 칠살격(七殺格)이라 부르며, 강한 승부욕, 위기 돌파력, 개혁 정신, 그리고 비범한 카리스마를 뜻합니다. 평온한 일상보다 긴장감과 도전 과제가 주어질 때 잠재력이 폭발하며, 불가능해 보이는 난제를 해결해 권위와 명성을 거머쥐는 영웅적 기질의 격국입니다.',
                     stageAndRole: '위기관리·구조조정 리더, 의료(외과)·법조·군경, 전략기획, 벤처 창업, 스포츠·경쟁 산업 등 승패가 명확한 무대에서 압도적인 존재감을 드러냅니다.',
                     remedyAdvice: '칠살의 기운을 제어하는 상신(식신 또는 인성)이 잘 작동해야 압박감이 명예로 바뀝니다. 조급한 독단을 경계하고 식신(전문 기술·유연한 표현)과 인성(깊은 사색)을 갈고닦으면 큰 권력을 쥡니다.'
@@ -2499,7 +2499,7 @@
                     motto: '예리한 직관과 독창적 통찰로 남들이 보지 못하는 해답을 찾는 전략가의 그릇',
                     sangsinName: '재성(財星)과 편관(偏官)',
                     sangsinElList: [jaeseongEl, gwanseongEl],
-                    sangsinReason: '재성(財星)은 편인의 깊은 사색을 현실적 실리와 실행력으로 일깨우고, 편관(偏官)과 만나면 살인상생(殺印相生)의 비범한 전략가 격국으로 거듭납니다.',
+                    sangsinReason: '재성(財星)은 편인의 깊은 사색을 현실적 실리와 실행력으로 일깨우고, 편관(偏官)과 만나면 관인상생(殺印相生)의 비범한 전략가 격국으로 거듭납니다.',
                     essence: '\'편인격(偏印格)\'은 남다른 직관력, 철학적 통찰, 특수 기술, 그리고 독창적인 발상을 상징합니다. 보편적인 상식이나 평범한 틀에 갇히지 않고, 현상의 이면을 꿰뚫어 보는 예리한 눈을 지녔기에 위기 상황에서 천재적인 해법을 제시하는 기획자·전략가의 기질을 품고 있습니다.',
                     stageAndRole: 'IT·AI 딥테크 기획, 전략 컨설팅, 심리·철학·인문 연구, 예술·디자인, 특수 전문 기술 및 1인 지식 기업에서 대체 불가능한 존재감을 발휘합니다.',
                     remedyAdvice: '생각이 너무 깊어 의심이 많아지거나 식신(꾸준한 생산활동)을 극제(도식)할 수 있으므로, 재성(현실 감각·목표 달성)의 기운으로 아이디어를 수익과 결과물로 연결하는 습관이 길합니다.'
@@ -2591,27 +2591,27 @@
                 const isSalInPartial = (salInDiagnosis.status === 'partial');
 
                 if (hasSiksangSurface && isSalInEstablished) {
-                    statusLabel = '상격 성립 (成格 · 제살·살인상생 겸비)';
+                    statusLabel = '상격 성립 (成格 · 제살·관인상생 겸비)';
                     statusBadgeCss = 'border-gold bg-gold/20 text-goldLight font-bold';
-                    statusDetail = `원국에 식상(${ELEMENT_META[siksangEl].kr}·${ELEMENT_META[siksangEl].hanja})이 자리하고, 《사주첩경》의 이대 요건(밀접 연결·중간 통관)을 충족한 인성(${ELEMENT_META[inseongEl].kr}·${ELEMENT_META[inseongEl].hanja})의 살인상생까지 성립되어 칠살을 권위로 승화시키는 대격입니다.`;
+                    statusDetail = `원국에 식상(${ELEMENT_META[siksangEl].kr}·${ELEMENT_META[siksangEl].hanja})이 자리하고, 《사주첩경》의 이대 요건(밀접 연결·중간 통관)을 충족한 인성(${ELEMENT_META[inseongEl].kr}·${ELEMENT_META[inseongEl].hanja})의 관인상생까지 성립되어 칠살을 권위로 승화시키는 대격입니다.`;
                 } else if (isSalInEstablished) {
-                    statusLabel = '상격 성립 (成格 · 사주첩경 살인상생)';
+                    statusLabel = '상격 성립 (成格 · 사주첩경 관인상생)';
                     statusBadgeCss = 'border-gold bg-gold/20 text-goldLight font-bold';
-                    statusDetail = `《사주첩경》의 살인상생 성립 요건(살·인·일주의 밀접 연결 및 중간 통관)이 원국에 온전히 갖추어져, 칠살의 강한 압박을 인성(${ELEMENT_META[inseongEl].kr}·${ELEMENT_META[inseongEl].hanja})이 받아 일간으로 생화하는 '살인상생(殺印相生)'의 귀격이 성립되었습니다.`;
+                    statusDetail = `《사주첩경》의 관인상생 성립 요건(살·인·일주의 밀접 연결 및 중간 통관)이 원국에 온전히 갖추어져, 칠살의 강한 압박을 인성(${ELEMENT_META[inseongEl].kr}·${ELEMENT_META[inseongEl].hanja})이 받아 일간으로 생화하는 '관인상생(殺印相生)'의 귀격이 성립되었습니다.`;
                 } else if (hasSiksangSurface) {
                     statusLabel = '상격 성립 (成格 · 식신제살)';
                     statusBadgeCss = 'border-gold bg-gold/20 text-goldLight font-bold';
                     statusDetail = hasInseongSurface
-                        ? `원국에 인성(${ELEMENT_META[inseongEl].kr})이 있으나 《사주첩경》 기준 위치·통관 요건이 미비하여 살인상생은 불성립한 대신, 식상(${ELEMENT_META[siksangEl].kr}·${ELEMENT_META[siksangEl].hanja})이 칠살의 날카로움을 직접 제어하는 '식신제살(食神制殺)'의 상격으로 격국을 완성했습니다.`
+                        ? `원국에 인성(${ELEMENT_META[inseongEl].kr})이 있으나 《사주첩경》 기준 위치·통관 요건이 미비하여 관인상생은 불성립한 대신, 식상(${ELEMENT_META[siksangEl].kr}·${ELEMENT_META[siksangEl].hanja})이 칠살의 날카로움을 직접 제어하는 '식신제살(食神制殺)'의 상격으로 격국을 완성했습니다.`
                         : `원국에 식상(${ELEMENT_META[siksangEl].kr}·${ELEMENT_META[siksangEl].hanja})이 분명히 자리하여 칠살의 날카로움을 전문 기술과 전략으로 제압하는 '식신제살(食神制殺)'의 상격이 성립되었습니다.`;
                 } else if (isSalInPartial) {
-                    statusLabel = '반성격 (半成格 · 조건부 살인상생)';
+                    statusLabel = '반성격 (半成格 · 조건부 관인상생)';
                     statusBadgeCss = 'border-gold/50 bg-gold/10 text-gold';
-                    statusDetail = `《사주첩경》의 살인상생 위치·통관 구조는 갖추었으나 원국 내 탐재괴인(재극인) 또는 합거로 인성의 생화력이 일부 제약을 받습니다. 대운·세운에서 인성이 보호받을 때 귀격의 면모가 드러납니다.`;
+                    statusDetail = `《사주첩경》의 관인상생 위치·통관 구조는 갖추었으나 원국 내 탐재괴인(재극인) 또는 합거로 인성의 생화력이 일부 제약을 받습니다. 대운·세운에서 인성이 보호받을 때 귀격의 면모가 드러납니다.`;
                 } else if (hasInseongSurface && salInDiagnosis.status === 'unestablished') {
                     statusLabel = '살인불통격 (殺印不通 · 사주첩경 요건 미비)';
                     statusBadgeCss = 'border-vermilion/60 bg-vermilion/20 text-[#f3a69e] font-semibold';
-                    statusDetail = `원국에 인성(${ELEMENT_META[inseongEl].kr}·${ELEMENT_META[inseongEl].hanja})이 존재하나 《사주첩경》이 강조하는 '살·인·일주의 밀접 연결 및 중간 통관' 요건이 결여되어 살인상생이 성립하지 않습니다. 대운·세운에서 일간 인접 궁위에 통관 인수가 들어오거나 식상(${ELEMENT_META[siksangEl].kr})으로 제살할 때 크게 발복합니다.`;
+                    statusDetail = `원국에 인성(${ELEMENT_META[inseongEl].kr}·${ELEMENT_META[inseongEl].hanja})이 존재하나 《사주첩경》이 강조하는 '살·인·일주의 밀접 연결 및 중간 통관' 요건이 결여되어 관인상생이 성립하지 않습니다. 대운·세운에서 일간 인접 궁위에 통관 인수가 들어오거나 식상(${ELEMENT_META[siksangEl].kr})으로 제살할 때 크게 발복합니다.`;
                 } else if (hasInseongHidden || hasSiksangHidden) {
                     const hiddenNames = [
                         hasInseongHidden ? `인성(${ELEMENT_META[inseongEl].kr}·${ELEMENT_META[inseongEl].hanja})` : null,
@@ -2716,9 +2716,9 @@
             } else if (gyeokKey === '편관격' && hasSiksin && hasPyeonin && !hasJaeseong) {
                 warningNote = '칠살을 제어하는 식신(食神) 곁에 편인(偏印)이 있어 \'효신탈식(梟神奪食)\'을 경계해야 합니다. 재성(현실 감각·목표 실행)을 보강하면 칠살의 권위가 온전히 빛납니다.';
             } else if (gyeokKey === '편관격' && salInDiagnosis.status === 'established' && !hasSiksin) {
-                warningNote = '《사주첩경》의 살인상생 이대 요건(밀접 연결·중간 통관)이 성립되어 칠살의 강한 기운이 인성(印星)을 거쳐 학문·덕망·권위로 순화되는 정통 \'살인상생(殺印相生)\'의 조화를 이루고 있습니다.';
+                warningNote = '《사주첩경》의 관인상생 이대 요건(밀접 연결·중간 통관)이 성립되어 칠살의 강한 기운이 인성(印星)을 거쳐 학문·덕망·권위로 순화되는 정통 \'관인상생(殺印相生)\'의 조화를 이루고 있습니다.';
             } else if (gyeokKey === '편관격' && hasInseong && salInDiagnosis.status === 'unestablished') {
-                warningNote = '원국에 인성이 있더라도 《사주첩경》 기준 위치 이격 또는 중간 통관 부재로 살인상생이 불성립한 상태이므로, 칠살의 압박을 직접 감당하기보다 식상(전문 기술·전략)과 대운의 통관을 적극 활용해야 합니다.';
+                warningNote = '원국에 인성이 있더라도 《사주첩경》 기준 위치 이격 또는 중간 통관 부재로 관인상생이 불성립한 상태이므로, 칠살의 압박을 직접 감당하기보다 식상(전문 기술·전략)과 대운의 통관을 적극 활용해야 합니다.';
             } else if (gyeokKey === '편관격' && hasSiksin && !hasPyeonin) {
                 warningNote = '원국에 식신(食神)이 자리하여 칠살의 날카로움을 전문 기술과 전략으로 다스리는 \'식신제살(食神制殺)\'의 조화를 이루고 있습니다.';
             } else if (gyeokKey === '식신격' && hasPyeonin && !hasJaeseong) {
@@ -2788,7 +2788,7 @@
                     <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-2.5 border-b border-gold/15">
                         <div class="flex items-center gap-2">
                             <span class="px-2 py-0.5 rounded text-[11px] font-serif font-bold bg-vermilion/25 border border-vermilion/50 text-[#f3a69e]">四柱捷徑 秘傳</span>
-                            <h4 class="font-serif text-sm sm:text-base font-bold text-gold">살인상생(殺印相生) 성립 요건 정밀 감별</h4>
+                            <h4 class="font-serif text-sm sm:text-base font-bold text-gold">관인상생(殺印相生) 성립 요건 정밀 감별</h4>
                         </div>
                         <span class="inline-block px-2.5 py-0.5 rounded text-xs font-serif border ${salIn.verdictBadgeCss} self-start sm:self-center">
                             ${salIn.verdictTitle}
@@ -3466,9 +3466,9 @@
                 if (isSalInEstablished) {
                     archetype = {
                         code: '殺印相生型',
-                        name: '권위·전략 리더형 (살인상생형)',
+                        name: '권위·전략 리더형 (관인상생형)',
                         motto: '칠살의 압박을 학식과 권위로 승화시켜 큰 조직을 이끄는 지장(智將)',
-                        summary: '《사주첩경》의 살인상생 요건을 충족한 편관격 명식으로, 고난도 책무와 위기(칠살)를 깊은 전문성과 자격(인성)으로 풀어내어 공공·대기업·전문 분야의 핵심 권위자로 자리매김하는 리더형 천직 구조입니다.',
+                        summary: '《사주첩경》의 관인상생 요건을 충족한 편관격 명식으로, 고난도 책무와 위기(칠살)를 깊은 전문성과 자격(인성)으로 풀어내어 공공·대기업·전문 분야의 핵심 권위자로 자리매김하는 리더형 천직 구조입니다.',
                         workStyle: '책임과 권한이 분명한 대기업 핵심 조직, 공공·연구기관, 법조·금융·의료 등 전문성과 통솔력이 동시에 요구되는 무대에 최적입니다.'
                     };
                 } else if (sipsungPct.siksang >= 15) {
@@ -3554,7 +3554,7 @@
                 if (sipsungPct.gwanseong >= 15) {
                     archetype = {
                         code: '偏印·殺印相生型',
-                        name: '고난도 전략·위기 해결 지략가형 (편인·살인상생)',
+                        name: '고난도 전략·위기 해결 지략가형 (편인·관인상생)',
                         motto: '예리한 직관과 비범한 통찰로 위기 속에서 해법을 도출하는 참모이자 전략가',
                         summary: '편인격의 비범한 직관력과 문제 해결 능력이 관살(중책·조직 과제)과 만나, 위기 상황에서 누구도 떠올리지 못한 전략적 해법을 제시하는 핵심 참모·지략가형 천직입니다.',
                         workStyle: '경영 전략 컨설팅, 위기관리·정보분석, 딥테크·AI 아키텍처 설계 및 고난도 의사결정을 보좌·총괄하는 무대가 최적입니다.'
